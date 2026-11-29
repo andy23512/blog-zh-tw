@@ -5,9 +5,10 @@
 Traditional Chinese (zh-TW) edition of Tangent Chang's personal blog about
 CharaChorder and Forge input devices. It's a Hexo static site whose posts are
 generated from notes fetched out of HackMD (via the HackMD API) rather than
-written directly as markdown in this repo in the normal Hexo way. There is a
-sibling English-language repo (`blog`, linked as `otherLanguage` in
-`site.config.ts`) that mirrors this one.
+written directly as markdown in this repo in the normal Hexo way. There are
+two sibling repos that mirror this one: the English edition (`blog`) and the
+Japanese edition (`blog-ja`), both listed in `otherLanguages` in
+`site.config.ts`.
 
 ## Tech stack
 
@@ -27,12 +28,12 @@ sibling English-language repo (`blog`, linked as `otherLanguage` in
   image referenced by `site.config.ts` → `ogImage`.
 - `yarn deploy` — `hexo deploy`.
 - `yarn check:sync` — runs `bin/check-sibling-sync.ts`: verifies that the files
-  meant to be identical across `blog` and `blog-zh-tw` (`bin/`, `model/`,
+  meant to be identical across `blog`, `blog-zh-tw` and `blog-ja` (`bin/`, `model/`,
   `util/`, `scripts/`, `scaffolds/`, `package.json`, `yarn.lock`,
   `tsconfig.json`, `.eslintrc.js`, `.gitignore`, `.gitlab-ci.yml`, the `.github/`
   workflow and dependabot config, `_config.landscape.yml`, `LICENSE`) really
   are; exits 1 and lists the differences otherwise. It compares the working
-  trees of the two sibling directories and does not check `_config.yml`,
+  trees of the sibling directories (every other edition next to it, or just one with `--sibling <path>`) and does not check `_config.yml`,
   `_config.next.yml` or `site.config.ts`, which are expected to differ. Run it
   before committing changes to any of those files.
 - No test script and no `lint` script in `package.json`; `.eslintrc.js`
@@ -48,7 +49,8 @@ sibling English-language repo (`blog`, linked as `otherLanguage` in
 2. `bin/fetch-note-table.ts` — pulls a published Google Sheet (URL in
    `config.json`, gitignored) into `res/note-table-data.json`. This sheet is
    the source of truth for which HackMD notes belong to *this* language
-   edition (filtered by `noteCategories` in `site.config.ts`).
+   edition (filtered by `noteCategories` in `site.config.ts`). Each other edition's counterpart note sits in its own column,
+   given by `otherLanguages[].noteTableColumn` in `site.config.ts`.
 3. `bin/generate-posts.ts` — cross-references the two JSON files and writes
    Hexo markdown posts into `source/_posts/`, rewriting internal HackMD links
    into `{% post_path %}` tags and downloading referenced images into
@@ -65,10 +67,10 @@ sibling English-language repo (`blog`, linked as `otherLanguage` in
 
 - **Cross-repo parity constraint**: the header comment in `site.config.ts`
   states that everything under `bin/`, `model/`, `util/`, and `scripts/` is
-  meant to be byte-identical between this repo and the English `blog` repo —
+  meant to be byte-identical between this repo and the `blog` and `blog-ja` repos —
   only `site.config.ts` itself should hold per-language differences. Keep
   that in mind before editing those directories: changes likely need to be
-  mirrored in the sibling repo.
+  mirrored in the sibling repos.
 - **Posts are generated, not hand-authored**: don't hand-edit files under
   `source/_posts/` expecting them to persist — they get overwritten by
   `generate-posts.ts` on the next run. Edit the HackMD note or the note-table
