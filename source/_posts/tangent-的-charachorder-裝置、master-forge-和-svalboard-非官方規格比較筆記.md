@@ -2,7 +2,7 @@
 title: Tangent 的 CharaChorder 裝置、Master Forge 和 Svalboard 非官方規格比較筆記
 description: Tangent 在這個非官方的筆記中收集和比較了 CharaChorder 裝置、Master Forge 和 Svalboard 的規格。
 date: 2024-10-27T06:34:17.240Z
-updated: 2026-11-29T09:34:37.131Z
+updated: 2026-11-29T09:49:36.666Z
 categories: [筆記, 比較]
 alias:
   - /2024/10/25/tangent-的-charachorder-裝置、master-forge-和-svalboard-非官方規格比較筆記/
@@ -28,7 +28,7 @@ hackMDUrl: https://hackmd.io/@andy23512/rJ-gyPjxye
 3. CCU 和 CC2.1 跟 CC2 用的是一樣的電路板，所以它們的一些規格會跟 CC2 一樣。 
 4. 如果你有任何問題，你可以在他們的 Discord 伺服器上進一步確認規格。
 5. `???` 是我不確定或者找不到資訊的規格，所以如果你知道任何有用的資源的話，請用 Discord 聯絡我 (Tangent Chang, @andy23512)。
-6. [Device Comparator](https://andy23512.github.io/device-comparator/) 是這個比較筆記的網頁應用程式版。（目前僅有英文版。）
+6. [Device Comparator](https://andy23512.github.io/device-comparator/) 是這個比較筆記的網頁應用程式版。
 7. 如果你想了解的是根據我實際使用的經驗的比較，可以參考我的評價文章。
     - <a href="{% post_path tangent-對-charachorder-one-的評價 %}">對 CC1 的評價</a>
     - <a href="{% post_path tangent-對-charachorder-two-的評價 %}">對 CC2 的評價</a>
