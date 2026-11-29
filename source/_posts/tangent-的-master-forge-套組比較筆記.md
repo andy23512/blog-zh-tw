@@ -11,10 +11,10 @@ alias:
   - /2024/10/28/tangent-的-master-forge-套組比較筆記/
   - /2024/10/29/tangent-的-master-forge-套組比較筆記/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-bundle-comparison-note-of-master-forge/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/tangent-による-master-forge-のバンドル比較ノート/
 hackMDUrl: https://hackmd.io/@andy23512/rklH8Lsxkx

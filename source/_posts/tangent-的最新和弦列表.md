@@ -11,10 +11,10 @@ alias:
   - /2024/03/28/tangent-的最新和弦列表/
   - /2024/03/29/tangent-的最新和弦列表/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-latest-chord-list/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/tangent-の最新和音一覧/
 hackMDUrl: https://hackmd.io/@andy23512/rJS6r9-J0

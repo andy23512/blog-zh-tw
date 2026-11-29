@@ -11,10 +11,10 @@ alias:
   - /2025/01/04/tangent-對-charachorder-two-的評價/
   - /2025/01/05/tangent-對-charachorder-two-的評價/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-review-to-charachorder-two/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-two-のレビュー/
 hackMDUrl: https://hackmd.io/@andy23512/HyVb-_BUyl

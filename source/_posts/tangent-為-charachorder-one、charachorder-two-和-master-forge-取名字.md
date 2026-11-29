@@ -11,10 +11,10 @@ alias:
   - /2024/07/27/tangent-為-charachorder-one、charachorder-two-和-master-forge-取名字/
   - /2024/07/28/tangent-為-charachorder-one、charachorder-two-和-master-forge-取名字/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-giving-chinese-names-and-device-names-to-charachorder-one-charachorder-two-and-master-forge/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/alnitak-アルニタク-tangent-が開発した-charachorder-3d-入力デバイス向け練習ツール/
 hackMDUrl: https://hackmd.io/@andy23512/rJD_0hxt0

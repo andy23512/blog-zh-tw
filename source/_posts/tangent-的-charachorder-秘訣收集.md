@@ -11,10 +11,10 @@ alias:
   - /2025/12/01/tangent-的-charachorder-秘訣收集/
   - /2025/12/02/tangent-的-charachorder-秘訣收集/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-collection-of-charachorder-tips/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/tangent-の-charachorder-tips-集/
 hackMDUrl: https://hackmd.io/@andy23512/HkxmY9K-Zx

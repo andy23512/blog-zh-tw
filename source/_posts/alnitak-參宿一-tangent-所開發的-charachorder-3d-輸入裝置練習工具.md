@@ -11,10 +11,10 @@ alias:
   - /2024/05/02/alnitak-參宿一-tangent-所開發的-charachorder-3d-輸入裝置練習工具/
   - /2024/05/03/alnitak-參宿一-tangent-所開發的-charachorder-3d-輸入裝置練習工具/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/alnitak-a-practice-tool-of-charachorder-3d-input-devices-developed-by-tangent/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-one・charachorder-two・master-forge-への台湾国語名とデバイス名の命名/
 hackMDUrl: https://hackmd.io/@andy23512/BJDyu6kf0

@@ -11,10 +11,10 @@ alias:
   - /2025/07/13/tangent-對學習使用-charachorder-3d-輸入裝置英打（逐字輸入）的建議/
   - /2025/07/14/tangent-對學習使用-charachorder-3d-輸入裝置英打（逐字輸入）的建議/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-suggestions-for-learning-english-character-entry-on-charachorder-3d-input-devices/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-3d-入力デバイスでの英語の文字入力の学習に関するおすすめ/
 hackMDUrl: https://hackmd.io/@andy23512/Hk1KwVkIxx

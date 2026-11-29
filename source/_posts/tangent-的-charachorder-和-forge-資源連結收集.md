@@ -11,10 +11,10 @@ alias:
   - /2024/10/28/tangent-的-charachorder-和-forge-資源連結收集/
   - /2024/10/29/tangent-的-charachorder-和-forge-資源連結收集/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-collection-of-charachorder-and-forge-resource-links/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-と-forge-のリソースリンク集/
 hackMDUrl: https://hackmd.io/@andy23512/rkkSp-jg1g

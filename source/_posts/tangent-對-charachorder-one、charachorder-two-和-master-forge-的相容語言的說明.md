@@ -11,10 +11,10 @@ alias:
   - /2024/10/11/tangent-對-charachorder-one、charachorder-two-和-master-forge-的相容語言的說明/
   - /2024/10/12/tangent-對-charachorder-one、charachorder-two-和-master-forge-的相容語言的說明/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-explanation-to-the-compatible-languages-of-charachorder-one-charachorder-two-and-master-forge/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-one・charachorder-two・master-forge-の対応言語に関する解説/
 hackMDUrl: https://hackmd.io/@andy23512/SJ5KSVE1yx

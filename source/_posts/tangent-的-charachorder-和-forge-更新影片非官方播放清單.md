@@ -11,10 +11,10 @@ alias:
   - /2024/10/28/tangent-的-charachorder-和-forge-更新影片非官方播放清單/
   - /2024/10/29/tangent-的-charachorder-和-forge-更新影片非官方播放清單/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-unofficial-playlist-of-charachorder-and-forge-update-videos/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/tangent-による-charachorder・forge-アップデート動画の非公式プレイリスト/
 hackMDUrl: https://hackmd.io/@andy23512/rk_Urqcgkg

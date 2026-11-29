@@ -11,10 +11,10 @@ alias:
   - /2025/01/16/tangent-的非官方-master-forge-訂單履行統計/
   - /2025/01/17/tangent-的非官方-master-forge-訂單履行統計/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-unofficial-master-forge-fulfillment-statistic/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/tangent-による非公式-master-forge-出荷状況統計/
 hackMDUrl: https://hackmd.io/@andy23512/HyaAc1SwJe

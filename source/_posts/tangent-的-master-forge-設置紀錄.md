@@ -11,10 +11,10 @@ alias:
   - /2025/03/14/tangent-的-master-forge-設置紀錄/
   - /2025/03/15/tangent-的-master-forge-設置紀錄/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-master-forge-set-up-record/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/tangent-の-master-forge-セットアップ記録/
 hackMDUrl: https://hackmd.io/@andy23512/rkYjqulnyg

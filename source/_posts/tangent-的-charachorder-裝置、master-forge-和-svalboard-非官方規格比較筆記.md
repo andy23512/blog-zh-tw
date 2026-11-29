@@ -11,10 +11,10 @@ alias:
   - /2024/10/28/tangent-的-charachorder-裝置、master-forge-和-svalboard-非官方規格比較筆記/
   - /2024/10/29/tangent-的-charachorder-裝置、master-forge-和-svalboard-非官方規格比較筆記/
 otherLanguages:
-  - text: English Version
+  - text: English
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-unofficial-spec-comparison-note-of-charachorder-devices-master-forge-and-svalboard/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-各デバイス・master-forge・svalboard-の非公式スペック比較ノート/
 hackMDUrl: https://hackmd.io/@andy23512/rJ-gyPjxye
