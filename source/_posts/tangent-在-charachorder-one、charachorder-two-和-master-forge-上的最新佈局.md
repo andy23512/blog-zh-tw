@@ -2,7 +2,7 @@
 title: Tangent 在 CharaChorder One、CharaChorder Two 和 Master Forge 上的最新佈局
 description: Tangent 解釋他在 CharaChorder One、CharaChorder Two 和 Master Forge 上的最新佈局。
 date: 2024-11-03T04:25:53.994Z
-updated: 2026-11-09T04:06:51.063Z
+updated: 2026-11-29T08:09:01.658Z
 categories: [文章, 佈局]
 alias:
   - /2024/11/01/tangent-在-charachorder-one、charachorder-two-和-master-forge-上的最新佈局/

@@ -2,7 +2,7 @@
 title: Tangent 尋找在 Master Forge 上的注音輸入方式的歷程
 description: Tangent 分享了他尋找在 Master Forge 上使用注音輸入的方法的過程。
 date: 2024-03-28T15:51:48.814Z
-updated: 2026-11-28T04:48:49.789Z
+updated: 2026-11-29T08:08:34.556Z
 categories: [文章, 佈局]
 alias:
   - /2024/03/26/tangent-尋找在-master-forge-上的注音輸入方式的歷程/

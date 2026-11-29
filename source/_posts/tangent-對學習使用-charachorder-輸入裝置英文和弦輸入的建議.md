@@ -1,8 +1,8 @@
 ---
-title: Tangent 對學習使用 Charachorder 輸入裝置英文和弦輸入的建議
+title: Tangent 對學習使用 CharaChorder 輸入裝置英文和弦輸入的建議
 description: Tangent 分享他對學習使用 CharaChorder 輸入裝置英文和弦輸入的建議。
 date: 2026-06-21T11:18:34.473Z
-updated: 2026-11-13T12:57:07.548Z
+updated: 2026-11-29T08:08:50.518Z
 categories: [文章, 和弦]
 alias:
   - /2026/06/19/tangent-對學習使用-charachorder-輸入裝置英文和弦輸入的建議/

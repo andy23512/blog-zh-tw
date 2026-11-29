@@ -2,7 +2,7 @@
 title: CC Extensions - 能使打字網站顯示 CharaChorder 輸入裝置的鍵盤佈局的非官方瀏覽器擴充套件們
 description: Tangent 介紹他所開發的 CC 非官方瀏覽器擴充套件集。它們可以在 Keybr、Monkeytype 和 10FastFingers 上顯示 CharaChorder 輸入裝置的鍵盤佈局。
 date: 2025-10-19T12:54:51.906Z
-updated: 2026-11-28T07:17:49.085Z
+updated: 2026-11-29T08:06:30.456Z
 categories: [文章, 作品]
 alias:
   - /2025/10/17/cc-extensions-能使打字網站顯示-charachorder-輸入裝置的鍵盤佈局的非官方瀏覽器擴充套件們/

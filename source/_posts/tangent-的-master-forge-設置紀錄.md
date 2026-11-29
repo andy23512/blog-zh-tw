@@ -2,7 +2,7 @@
 title: Tangent 的 Master Forge 設置紀錄
 description: Tangent 在這篇筆記中紀錄他如何設置他的 Master Forge。
 date: 2025-03-13T15:32:48.594Z
-updated: 2025-04-15T13:24:27.228Z
+updated: 2026-11-29T08:14:13.158Z
 categories: [文章, 經驗]
 alias:
   - /2025/03/11/tangent-的-master-forge-設置紀錄/

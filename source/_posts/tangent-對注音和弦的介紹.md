@@ -2,7 +2,7 @@
 title: Tangent 對注音和弦的介紹
 description: Tangent 在這篇文章介紹了什麼是注音和弦。
 date: 2024-09-14T05:53:49.031Z
-updated: 2024-11-14T03:55:09.237Z
+updated: 2026-11-29T08:14:23.492Z
 categories: [文章, 語言]
 alias:
   - /2024/09/12/tangent-對注音和弦的介紹/

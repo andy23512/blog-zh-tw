@@ -2,7 +2,7 @@
 title: Tangent 的非官方 CharaChorder 和 Forge 學習進度統計
 description: 這篇筆記是關於 Tangent 從 CharaChorder Discord 伺服器中的 share-your-progress 頻道收集的學習進度（打字速度隨時間變化）統計。
 date: 2025-01-21T10:23:40.068Z
-updated: 2026-01-14T15:05:25.686Z
+updated: 2026-11-29T08:09:40.832Z
 categories: [筆記, 統計]
 alias:
   - /2025/01/19/tangent-的非官方-charachorder-和-forge-學習進度統計/

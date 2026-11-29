@@ -2,7 +2,7 @@
 title: Tangent 的最新和弦列表
 description: Tangent 在這篇文章分享了他最新的和弦列表。
 date: 2024-03-27T12:49:00.801Z
-updated: 2026-04-13T13:47:19.910Z
+updated: 2026-11-29T08:09:25.135Z
 categories: [文章, 和弦]
 alias:
   - /2024/03/25/tangent-的最新和弦列表/

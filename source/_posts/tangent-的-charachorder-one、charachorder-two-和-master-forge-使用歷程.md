@@ -1,8 +1,8 @@
 ---
-title: Tangent 的 Charachorder One、CharaChorder Two 和 Master Forge 使用歷程
+title: Tangent 的 CharaChorder One、CharaChorder Two 和 Master Forge 使用歷程
 description: Tangent 分享他使用 CharaChorder One、CharaChorder Two 和 Master Forge 的經歷和故事。
 date: 2024-03-27T08:53:19.876Z
-updated: 2025-12-21T00:36:15.329Z
+updated: 2026-11-29T08:09:48.470Z
 categories: [文章, 經驗]
 alias:
   - /2024/03/25/tangent-的-charachorder-one、charachorder-two-和-master-forge-使用歷程/

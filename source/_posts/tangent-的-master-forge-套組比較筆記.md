@@ -2,7 +2,7 @@
 title: Tangent 的 Master Forge 套組比較筆記
 description: Tangent 收集並比較各階段的 Master Forge 套組內容。
 date: 2024-10-27T05:57:12.197Z
-updated: 2026-08-21T01:52:50.856Z
+updated: 2026-11-29T08:09:15.949Z
 categories: [筆記, 比較]
 alias:
   - /2024/10/25/tangent-的-master-forge-套組比較筆記/

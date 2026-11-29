@@ -2,7 +2,7 @@
 title: Chara 常陳四 - Tangent 所開發的 CharaChorder 3D 輸入裝置和弦練習工具
 description: Tangent 在這篇文章介紹了 Chara 常陳四，他所開發的 CharaChorder 3D 輸入裝置和弦練習工具。
 date: 2026-06-22T01:56:39.633Z
-updated: 2026-10-03T10:21:23.119Z
+updated: 2026-11-29T08:09:05.579Z
 categories: [文章, 作品]
 alias:
   - /2026/06/20/chara-常陳四-tangent-所開發的-charachorder-3d-輸入裝置和弦練習工具/

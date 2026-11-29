@@ -2,7 +2,7 @@
 title: Tangent 的 CharaChorder 和 Forge 更新影片非官方播放清單
 description: Tangent 為 CharaChorder 和 Forge 的更新影片建立了一個播放清單。這個是那個播放清單的筆記。
 date: 2024-10-26T16:14:07.966Z
-updated: 2026-11-28T09:57:44.562Z
+updated: 2026-11-29T08:06:17.632Z
 categories: [筆記, 資源]
 alias:
   - /2024/10/25/tangent-的-charachorder-和-forge-更新影片非官方播放清單/

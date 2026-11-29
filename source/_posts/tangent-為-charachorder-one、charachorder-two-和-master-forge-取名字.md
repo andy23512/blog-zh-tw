@@ -1,8 +1,8 @@
 ---
 title: Tangent 為 CharaChorder One、CharaChorder Two 和 Master Forge 取名字
-description: 在這篇文章，Tangent 講解了他為 CharaChorder One、CharaChorder Two 和 Master Forge 取的中文和英文名字。 
+description: 在這篇文章，Tangent 講解了他為 CharaChorder One、CharaChorder Two 和 Master Forge 取的中文和英文名字。
 date: 2024-07-26T06:13:03.199Z
-updated: 2026-03-28T10:50:27.525Z
+updated: 2026-11-29T08:09:28.858Z
 categories: [文章, 作品]
 alias:
   - /2024/07/24/tangent-為-charachorder-one、charachorder-two-和-master-forge-取名字/

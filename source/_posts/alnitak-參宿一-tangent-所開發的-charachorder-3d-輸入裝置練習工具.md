@@ -2,7 +2,7 @@
 title: Alnitak 參宿一 - Tangent 所開發的 CharaChorder 3D 輸入裝置練習工具
 description: Tangent 在這篇文章介紹了 Alnitak 參宿一，他所開發的 CharaChorder 3D 輸入裝置練習工具。
 date: 2024-05-01T13:47:10.863Z
-updated: 2026-07-11T07:39:21.132Z
+updated: 2026-11-29T08:09:22.385Z
 categories: [文章, 作品]
 alias:
   - /2024/04/29/alnitak-參宿一-tangent-所開發的-charachorder-3d-輸入裝置練習工具/
@@ -16,7 +16,7 @@ otherLanguages:
     path: https://andy23512.github.io/blog/alnitak-a-practice-tool-of-charachorder-3d-input-devices-developed-by-tangent/
   - text: 日本語
     lang: ja
-    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-one・charachorder-two・master-forge-への台湾国語名とデバイス名の命名/
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-one・charachorder-two・master-forge-への中国語名とデバイス名の命名/
 hackMDUrl: https://hackmd.io/@andy23512/BJDyu6kf0
 ---
 {% blockquote %}

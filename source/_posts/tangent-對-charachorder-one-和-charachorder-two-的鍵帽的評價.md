@@ -2,7 +2,7 @@
 title: Tangent 對 CharaChorder One 和 CharaChorder Two 的鍵帽的評價
 description: Tangent 分享他對 CharaChorder One 和 CharaChorder Two 上的鍵帽的評價。
 date: 2025-07-12T11:52:51.837Z
-updated: 2025-11-26T11:19:20.851Z
+updated: 2026-11-29T08:09:50.572Z
 categories: [文章, 經驗]
 alias:
   - /2025/07/10/tangent-對-charachorder-one-和-charachorder-two-的鍵帽的評價/

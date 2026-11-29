@@ -2,7 +2,7 @@
 title: Tangent 的輸入裝置周邊配件和軟體應用程式
 description: Tangent 分享他與輸入裝置（包括鍵盤和 CharaChorder 裝置）一起使用的配件和軟體應用程式。
 date: 2025-01-05T10:37:26.568Z
-updated: 2026-03-23T11:09:13.721Z
+updated: 2026-11-29T08:09:33.162Z
 categories: [文章, 其他]
 alias:
   - /2025/01/03/tangent-的輸入裝置周邊配件和軟體應用程式/

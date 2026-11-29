@@ -2,7 +2,7 @@
 title: Tangent 對 Master Forge 的評價
 description: Tangent 在這篇文章中分享了他對 Master Forge 的評價。
 date: 2025-07-19T10:05:48.887Z
-updated: 2026-01-28T00:24:48.458Z
+updated: 2026-11-29T08:09:38.680Z
 categories: [文章, 經驗]
 alias:
   - /2025/07/17/tangent-對-master-forge-的評價/

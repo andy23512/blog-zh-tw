@@ -2,7 +2,7 @@
 title: Tangent 的和弦用法
 description: 在這篇筆記，Tangent 說明了他的幾種和弦用法，包含注音和弦和 CharaChorder 和弦，並說明他是如何避免它們之間的衝突。
 date: 2024-11-13T16:34:09.666Z
-updated: 2026-11-13T12:58:59.950Z
+updated: 2026-11-29T08:08:49.413Z
 categories: [文章, 和弦]
 alias:
   - /2024/11/12/tangent-的和弦用法/
