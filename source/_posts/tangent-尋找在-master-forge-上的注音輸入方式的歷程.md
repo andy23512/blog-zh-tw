@@ -2,7 +2,7 @@
 title: Tangent 尋找在 Master Forge 上的注音輸入方式的歷程
 description: Tangent 分享了他尋找在 Master Forge 上使用注音輸入的方法的過程。
 date: 2024-03-28T15:51:48.814Z
-updated: 2026-09-20T07:38:29.883Z
+updated: 2026-11-28T04:48:49.789Z
 categories: [文章, 佈局]
 alias:
   - /2024/03/26/tangent-尋找在-master-forge-上的注音輸入方式的歷程/
@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-progress-for-finding-a-bopomofo-solution-on-master-forge/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/master-forge-で注音入力の解決策を探る-tangent-の取り組み/
 hackMDUrl: https://hackmd.io/@andy23512/SJTGGMQkR
 ---
 ## （不採用）方向一：從天弦 41 鍵 V5 的佈局修改
@@ -158,11 +161,11 @@ Master Forge (M4G) 是 CC1 的接班人，它將不會有拇指的第三搖桿�
 
 在天弦 36 鍵佈局上，同一個鍵上的五對注音符號為：
 
-`ㄍ-ㄐ`、`ㄎ-ㄑ`、`ㄏ-Ｔ`、`ㄜ-ㄝ`、`ㄥ-ㄦ`
+`ㄍ-ㄐ`、`ㄎ-ㄑ`、`ㄏ-ㄒ`、`ㄜ-ㄝ`、`ㄥ-ㄦ`
 
 輸入法需要有個規則來判斷這幾對內要選擇哪個注音符號。
 
-#### `ㄍ-ㄐ`、`ㄎ-ㄑ`、`ㄏ-Ｔ`、`ㄜ-ㄝ` 的規則
+#### `ㄍ-ㄐ`、`ㄎ-ㄑ`、`ㄏ-ㄒ`、`ㄜ-ㄝ` 的規則
 
 如果我們詳細觀察這四對的所有注音組合，我們會發現到：
 

@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-usages-of-chording/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-の和音入力活用法/
 hackMDUrl: https://hackmd.io/@andy23512/SycZrIzM1l
 ---
 ## 前言

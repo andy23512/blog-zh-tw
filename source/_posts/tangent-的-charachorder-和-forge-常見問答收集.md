@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-collection-of-charachorder-and-forge-faq/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-と-forge-の-faq-集/
 hackMDUrl: https://hackmd.io/@andy23512/By5hvroeyx
 ---
 註：你也可以查看[CharaChorder 官方文件中的常見問題](https://docs.charachorder.com/FAQs.html)。

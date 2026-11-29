@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-layout-for-using-bopomofo-chinese-input-method-with-charachorder-one/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/charachorder-one-で注音入力を行うための-tangent-のレイアウト/
 hackMDUrl: https://hackmd.io/@andy23512/ByRaeCBAT
 ---
 ## CharaChorder One (CC1) 上的注音鍵盤佈局

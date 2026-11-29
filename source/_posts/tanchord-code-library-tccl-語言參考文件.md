@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tanchord-code-library-tccl-language-reference/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tanchord-code-library-tccl-言語リファレンス/
 hackMDUrl: https://hackmd.io/@andy23512/r1My0aWZ-l
 ---
 ## 前言

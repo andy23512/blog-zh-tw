@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-suggestions-for-learning-english-character-entry-on-charachorder-3d-input-devices/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-3d-入力デバイスでの英語の文字入力の学習に関するおすすめ/
 hackMDUrl: https://hackmd.io/@andy23512/Hk1KwVkIxx
 ---
 ![learning-stages](/blog-zh-tw/images/SJgIKtVAMe.png)

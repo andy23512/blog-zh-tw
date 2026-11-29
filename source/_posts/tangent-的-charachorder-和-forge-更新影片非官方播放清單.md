@@ -2,7 +2,7 @@
 title: Tangent 的 CharaChorder 和 Forge 更新影片非官方播放清單
 description: Tangent 為 CharaChorder 和 Forge 的更新影片建立了一個播放清單。這個是那個播放清單的筆記。
 date: 2024-10-26T16:14:07.966Z
-updated: 2026-11-14T23:49:22.765Z
+updated: 2026-11-28T09:57:44.562Z
 categories: [筆記, 資源]
 alias:
   - /2024/10/25/tangent-的-charachorder-和-forge-更新影片非官方播放清單/
@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-unofficial-playlist-of-charachorder-and-forge-update-videos/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder・forge-アップデート動画の非公式プレイリスト/
 hackMDUrl: https://hackmd.io/@andy23512/rk_Urqcgkg
 ---
 ## YouTube 播放清單
@@ -48,7 +51,7 @@ hackMDUrl: https://hackmd.io/@andy23512/rk_Urqcgkg
 
 - [CharaChorder 的 YouTube 頻道](https://www.youtube.com/@CharaChorder)
 - [CharaChorder 執行長的 YouTube 頻道](https://www.youtube.com/@crash-often)
-- [CharaChorder 的 FaceBook](https://www.facebook.com/CharaChorder)
+- [CharaChorder 的 Facebook](https://www.facebook.com/CharaChorder)
 - [CharaChorder 的 Instagram](https://www.instagram.com/charachorder/)
 - [CharaChorder 執行長的 LinkedIn](https://www.linkedin.com/in/rileykeen/)
 - [CharaChorder 執行長的 TikTok](https://www.tiktok.com/@rileyfordkeen)

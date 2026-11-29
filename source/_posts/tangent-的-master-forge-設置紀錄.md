@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-master-forge-set-up-record/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-の-master-forge-セットアップ記録/
 hackMDUrl: https://hackmd.io/@andy23512/rkYjqulnyg
 ---
 ## 開箱 (==Kickstarter 之前的預訂==)

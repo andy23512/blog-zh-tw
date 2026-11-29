@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tanchord-code-tc-code-an-unofficial-experimental-code-editor-for-the-chord-library-of-charachorder-device/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tanchord-code-tc-code-charachorder-デバイス向けの非公式・実験的な和音ライブラリエディタ/
 hackMDUrl: https://hackmd.io/@andy23512/ByANySg-Wg
 ---
 {% blockquote %}

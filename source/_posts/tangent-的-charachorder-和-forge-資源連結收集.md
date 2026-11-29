@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-collection-of-charachorder-and-forge-resource-links/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-と-forge-のリソースリンク集/
 hackMDUrl: https://hackmd.io/@andy23512/rkkSp-jg1g
 ---
 {% blockquote %}

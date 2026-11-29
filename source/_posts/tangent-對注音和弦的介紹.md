@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-introduction-to-bopomofo-chord/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による注音和音紹介/
 hackMDUrl: https://hackmd.io/@andy23512/SJHlrjf6R
 ---
 (註：注音和弦為我對聲韻並擊的另一種叫法。)

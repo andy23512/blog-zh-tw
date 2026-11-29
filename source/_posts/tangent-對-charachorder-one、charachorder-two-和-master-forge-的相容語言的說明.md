@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-explanation-to-the-compatible-languages-of-charachorder-one-charachorder-two-and-master-forge/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-one・charachorder-two・master-forge-の対応言語に関する解説/
 hackMDUrl: https://hackmd.io/@andy23512/SJ5KSVE1yx
 ---
 ## 簡短總結

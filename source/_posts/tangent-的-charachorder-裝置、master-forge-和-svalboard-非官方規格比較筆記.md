@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-unofficial-spec-comparison-note-of-charachorder-devices-master-forge-and-svalboard/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-各デバイス・master-forge・svalboard-の非公式スペック比較ノート/
 hackMDUrl: https://hackmd.io/@andy23512/rJ-gyPjxye
 ---
 ## 比較表 

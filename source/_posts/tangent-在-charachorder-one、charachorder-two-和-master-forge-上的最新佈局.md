@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-latest-layout-on-charachorder-one-charachorder-two-and-master-forge/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/charachorder-one・charachorder-two・master-forge-における-tangent-の最新レイアウト/
 hackMDUrl: https://hackmd.io/@andy23512/H15Uj_Ebyl
 ---
 ## 前言

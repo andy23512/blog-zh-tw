@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-collection-for-the-information-about-the-waking-problem-of-charachorder-devices/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-デバイスのスリープ復帰問題に関する情報まとめ/
 hackMDUrl: https://hackmd.io/@andy23512/rygE-8s1Nbg
 ---
 ## 簡短總結

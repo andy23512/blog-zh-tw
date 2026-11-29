@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-suggestions-for-typing-chinese-on-charachorder-one-charachorder-two-and-master-forge/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-one・charachorder-two・master-forge-での中国語や台湾国語入力のおすすめ/
 hackMDUrl: https://hackmd.io/@andy23512/Bye7QsCdR
 ---
 ## 簡短總結

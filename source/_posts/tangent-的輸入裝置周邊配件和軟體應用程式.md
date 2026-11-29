@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-accessories-and-software-applications-used-with-input-devices/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-が入力デバイスと併用しているアクセサリーとソフトウェア/
 hackMDUrl: https://hackmd.io/@andy23512/H1kg-k_Ikl
 ---
 ## 配件

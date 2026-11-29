@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-suggestion-for-learning-english-chorded-entry-on-charachorder-devices/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-デバイスでの英語和音入力学習に関するおすすめ/
 hackMDUrl: https://hackmd.io/@andy23512/Hkz9drrGGl
 ---
 ## 零、前置準備

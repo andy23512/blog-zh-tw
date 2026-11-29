@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-unofficial-charachorder-and-forge-learning-progress-statistic/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による非公式-charachorder・forge-習得状況統計/
 hackMDUrl: https://hackmd.io/@andy23512/S1NhHlpD1x
 ---
 {% blockquote %}

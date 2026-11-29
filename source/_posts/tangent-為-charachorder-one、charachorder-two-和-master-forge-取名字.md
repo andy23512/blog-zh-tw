@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-giving-chinese-names-and-device-names-to-charachorder-one-charachorder-two-and-master-forge/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/alnitak-アルニタク-tangent-が開発した-charachorder-3d-入力デバイス向け練習ツール/
 hackMDUrl: https://hackmd.io/@andy23512/rJD_0hxt0
 ---
 ## 前言

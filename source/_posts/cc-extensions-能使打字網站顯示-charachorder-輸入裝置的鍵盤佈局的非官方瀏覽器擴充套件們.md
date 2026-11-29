@@ -2,7 +2,7 @@
 title: CC Extensions - 能使打字網站顯示 CharaChorder 輸入裝置的鍵盤佈局的非官方瀏覽器擴充套件們
 description: Tangent 介紹他所開發的 CC 非官方瀏覽器擴充套件集。它們可以在 Keybr、Monkeytype 和 10FastFingers 上顯示 CharaChorder 輸入裝置的鍵盤佈局。
 date: 2025-10-19T12:54:51.906Z
-updated: 2026-10-08T00:32:59.711Z
+updated: 2026-11-28T07:17:49.085Z
 categories: [文章, 作品]
 alias:
   - /2025/10/17/cc-extensions-能使打字網站顯示-charachorder-輸入裝置的鍵盤佈局的非官方瀏覽器擴充套件們/
@@ -15,10 +15,13 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/cc-extensions-unofficial-extensions-that-display-the-layout-of-charachorder-input-devices-on-typing-websites/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/cc-extensions-タイピングサイト上に-charachorder-入力デバイスのレイアウトを表示する非公式拡張機能/
 hackMDUrl: https://hackmd.io/@andy23512/BJ4oJPfAgx
 ---
 {% blockquote %}
-:information_source: 免責聲明：本擴充套件與 CharaChorder、Keybr 和Monkeytype 沒有隸屬、關聯、授權、認可，或任何正式關聯的關係。
+:information_source: 免責聲明：本擴充套件與 CharaChorder、Keybr、Monkeytype 和 10FastFingers 沒有隸屬、關聯、授權、認可，或任何正式關聯的關係。
 {% endblockquote %}
 
 ## 連結
@@ -90,7 +93,7 @@ hackMDUrl: https://hackmd.io/@andy23512/BJ4oJPfAgx
 
 ![icon-128](/blog-zh-tw/images/r1QCPP31Zx.png)
 
-而 Monkeytype CC Extension 和 10FastFingers CC Extension 那邊，我就用他們的主題樣式做了類似的。
+而 Monkeytype 和 10FastFingers 那邊，我就用他們的主題樣式做了類似的。
 
 ![icon-128](/blog-zh-tw/images/SJyL5eRy-e.png)
 

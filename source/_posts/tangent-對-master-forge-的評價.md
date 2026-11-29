@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-review-to-master-forge/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-master-forge-のレビュー/
 hackMDUrl: https://hackmd.io/@andy23512/HJHZA1FIex
 ---
 ## Preface

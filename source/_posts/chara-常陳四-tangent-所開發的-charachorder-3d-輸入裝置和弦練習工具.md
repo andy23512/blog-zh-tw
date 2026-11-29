@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/chara-a-chord-practice-tool-of-charachorder-3d-input-devices-developed-by-tangent/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/chara-カラ-tangent-が開発した-charachorder-3d-入力デバイス向けの和音練習ツール/
 hackMDUrl: https://hackmd.io/@andy23512/H1xwLf8MMe
 ---
 {% blockquote %}

@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-bundle-comparison-note-of-master-forge/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-master-forge-のバンドル比較ノート/
 hackMDUrl: https://hackmd.io/@andy23512/rklH8Lsxkx
 ---
 ## 比較表

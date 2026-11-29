@@ -14,6 +14,9 @@ otherLanguages:
   - text: English Version
     lang: en
     path: https://andy23512.github.io/blog/tangent-s-review-to-key-caps-of-charachorder-one-and-charachorder-two/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-one-と-charachorder-two-のキーキャップのレビュー/
 hackMDUrl: https://hackmd.io/@andy23512/Bk29n6yUxx
 ---
 ## 前言
