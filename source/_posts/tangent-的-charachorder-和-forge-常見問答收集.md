@@ -2,7 +2,7 @@
 title: Tangent 的 CharaChorder 和 Forge 常見問答收集
 description: Tangent 在這個筆記中收集一些 CharaChoder Discord 伺服器上常見的問答。如此會比較容易管理以及複製貼上。
 date: 2024-10-27T04:55:14.338Z
-updated: 2026-11-29T08:09:19.365Z
+updated: 2026-12-09T01:19:17.837Z
 categories: [筆記, 資源]
 alias:
   - /2024/10/25/tangent-的-charachorder-和-forge-常見問答收集/
@@ -41,10 +41,6 @@ CC 和 Forge 裝置是在 CCOS 上運作。目前支援 4 層。(CCOS 版本在 
 詳答：你可以查看<a href="{% post_path tangent-對-charachorder-one、charachorder-two-和-master-forge-的相容語言的說明 %}">我的 CC1 和 M4G 的相容語言文章</a>
 
 ## Master Forge
-
-### 訂購 Master Forge 的地方
-
-可以在 [Master Forge](https://www.charachorder.com/collections/forge-collection/products/master-forge-1) 和 [Master Forge Premium](https://www.charachorder.com/collections/forge-collection/products/master-forge-premium) 的產品頁面訂購。
 
 ### Kickstarter 前中後，Master Forge 套組的變化
 

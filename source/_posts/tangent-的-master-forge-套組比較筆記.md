@@ -2,7 +2,7 @@
 title: Tangent 的 Master Forge 套組比較筆記
 description: Tangent 收集並比較各階段的 Master Forge 套組內容。
 date: 2024-10-27T05:57:12.197Z
-updated: 2026-11-29T08:09:15.949Z
+updated: 2026-12-09T01:18:09.974Z
 categories: [筆記, 比較]
 alias:
   - /2024/10/25/tangent-的-master-forge-套組比較筆記/
@@ -27,7 +27,7 @@ hackMDUrl: https://hackmd.io/@andy23512/rklH8Lsxkx
 2. <div class="check"></div> 表示該項目確定會在該套組中。
 3. 如果你有任何疑問，你可以在 CharaChorder Discord 伺服器上進一步確認套組內容。
 
-|項目|KS 前預訂|[KS - Basic](https://www.kickstarter.com/projects/charachorder/the-master-forge-a-keyboard-built-for-you/rewards#reward-UmV3YXJkLVVtVjNZWEprTFRFd01URXlNRFV5)|[KS - Premium](https://www.kickstarter.com/projects/charachorder/the-master-forge-a-keyboard-built-for-you/rewards#reward-UmV3YXJkLVVtVjNZWEprTFRFd01ETTVNelEx)|[KS 後 - Basic](https://www.charachorder.com/collections/forge-collection/products/master-forge-1)|[KS 後 - Premium](https://www.charachorder.com/collections/forge-collection/products/master-forge-premium)|
+|項目|KS 前預訂|[KS - Basic](https://www.kickstarter.com/projects/charachorder/the-master-forge-a-keyboard-built-for-you/rewards#reward-UmV3YXJkLVVtVjNZWEprTFRFd01URXlNRFV5)|[KS - Premium](https://www.kickstarter.com/projects/charachorder/the-master-forge-a-keyboard-built-for-you/rewards#reward-UmV3YXJkLVVtVjNZWEprTFRFd01ETTVNelEx)|KS 後 - Basic|KS 後 - Premium|
 |-|-|-|-|-|-|
 |Left & Right Digitizers with rubberized keycaps|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|
 |Electrical Bridge Connector|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|
