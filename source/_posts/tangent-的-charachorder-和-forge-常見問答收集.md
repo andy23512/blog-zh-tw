@@ -2,7 +2,7 @@
 title: Tangent 的 CharaChorder 和 Forge 常見問答收集
 description: Tangent 在這個筆記中收集一些 CharaChoder Discord 伺服器上常見的問答。如此會比較容易管理以及複製貼上。
 date: 2024-10-27T04:55:14.338Z
-updated: 2026-12-09T01:19:17.837Z
+updated: 2026-12-24T09:35:20.945Z
 categories: [筆記, 資源]
 alias:
   - /2024/10/25/tangent-的-charachorder-和-forge-常見問答收集/
@@ -21,7 +21,7 @@ hackMDUrl: https://hackmd.io/@andy23512/By5hvroeyx
 ---
 註：你也可以查看[CharaChorder 官方文件中的常見問題](https://docs.charachorder.com/FAQs.html)。
 
-## 全部裝置 (Master Forge 和 CharaChorder One/Two)
+## 全部裝置 (Master Forge (M4G) 和 CharaChorder One/Two (CC1/2))
 
 ### 出貨日期
 
@@ -33,7 +33,7 @@ https://docs.charachorder.com/Layout.html#design-of-the-layout
 
 ### 佈局層
 
-CC 和 Forge 裝置是在 CCOS 上運作。目前支援 4 層。(CCOS 版本在 3.0.0 以上，且裝置的晶片組不是 M0。)
+CharaChorder (CC) 和 Forge 裝置是在 CCOS 上運作。目前支援 4 層。(CCOS 版本在 3.0.0 以上，且裝置的晶片組不是 M0。)
 
 ### 相容語言
 

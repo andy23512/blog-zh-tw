@@ -2,7 +2,7 @@
 title: Tangent 的輸入裝置周邊配件和軟體應用程式
 description: Tangent 分享他與輸入裝置（包括鍵盤和 CharaChorder 裝置）一起使用的配件和軟體應用程式。
 date: 2025-01-05T10:37:26.568Z
-updated: 2026-11-29T08:09:33.162Z
+updated: 2026-12-24T09:04:55.166Z
 categories: [文章, 其他]
 alias:
   - /2025/01/03/tangent-的輸入裝置周邊配件和軟體應用程式/
@@ -23,7 +23,7 @@ hackMDUrl: https://hackmd.io/@andy23512/H1kg-k_Ikl
 
 ### 手部護具
 
-在我的 <a href="{% post_path tangent-的-charachorder-one、charachorder-two-和-master-forge-使用歷程 %}#1-%E6%88%91%E5%A6%82%E4%BD%95%E9%81%87%E8%A6%8B-CharaChorder-One-CC1">CC1 和 CC2 使用歷程</a> 中有提到，我的食指和手腕曾經有疼痛問題，主要是長期的不良打字習慣所造成的。為了減緩這個問題，我買了 [Copper Compression](https://www.coppercompression.com/) 的半指手套、護腕和指托。它們很有效地減輕了我的疼痛。到現在，我有時候也會戴著手套使用 CC2，我的雙手感覺舒適兩倍。
+在我的 <a href="{% post_path tangent-的-charachorder-one、charachorder-two-和-master-forge-使用歷程 %}#1-%E6%88%91%E5%A6%82%E4%BD%95%E9%81%87%E8%A6%8B-CharaChorder-One-CC1">CharaChorder One (CC1) 和 CharaChorder Two (CC2) 使用歷程</a> 中有提到，我的食指和手腕曾經有疼痛問題，主要是長期的不良打字習慣所造成的。為了減緩這個問題，我買了 [Copper Compression](https://www.coppercompression.com/) 的半指手套、護腕和指托。它們很有效地減輕了我的疼痛。到現在，我有時候也會戴著手套使用 CC2，我的雙手感覺舒適兩倍。
 
 ### 鍵盤架
 
@@ -55,7 +55,7 @@ hackMDUrl: https://hackmd.io/@andy23512/H1kg-k_Ikl
 
 #### 輸入法
 
-在我的 Mac 電腦上有四個輸入法，ABC（英文）、注音（Mac 內建）、修改過的小麥注音、和日文輸入法。
+在我的 Mac 電腦上有四個輸入法，ABC（英文）、注音（Mac 內建）、修改過的小麥注音（有我為了 CC1、CC2、Master Forge (M4G) 自訂的注音佈局）、和日文輸入法。
 
 為了能快速切換到特定的輸入法，我設定了以下的快捷鍵。(https://github.com/andy23512/setting-files/blob/7360eae2f7980aa295c99575b98ee1874a448c2b/Shell/init.lua#L224-L263)
 

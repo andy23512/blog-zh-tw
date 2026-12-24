@@ -2,7 +2,7 @@
 title: TanChord Code (TC Code) - 非官方的、實驗性的 CharaChorder 和弦庫代碼編輯器
 description: 在這篇文章，Tanget 介紹了 TanChord Code (TC Code)。它是一款非官方的實驗性編輯器，能讓你用類似在代碼編輯器中編輯程式碼的方式，來編輯 CharaChorder 輸入裝置的和弦庫。
 date: 2025-11-23T08:00:54.183Z
-updated: 2026-11-29T08:09:57.177Z
+updated: 2026-12-24T09:00:26.791Z
 categories: [文章, 作品]
 alias:
   - /2025/11/21/tanchord-code-tc-code-非官方的、實驗性的-charachorder-和弦庫代碼編輯器/
@@ -50,7 +50,7 @@ hackMDUrl: https://hackmd.io/@andy23512/ByANySg-Wg
 
 ### 開發這個編輯器的緣由
 
-在<a href="{% post_path tangent-的和弦用法 %}">我的和弦用法這篇文章</a>有提到，CC 和弦和注音和弦在它們有相同輸入時會發生衝突。每次用即時添加和弦（Impulse Chord）或裝置管理工具新增和弦時都要檢查會花不少力氣，有時候我也會忘記檢查。檢查和弦是否有重複也相當麻煩。
+在<a href="{% post_path tangent-的和弦用法 %}">我的和弦用法這篇文章</a>有提到，CharaChorder 和弦和注音和弦在它們有相同輸入時會發生衝突。每次用即時添加和弦（Impulse Chord）或裝置管理工具新增和弦時都要檢查會花不少力氣，有時候我也會忘記檢查。檢查和弦是否有重複也相當麻煩。
 
 身為一個軟體工程師，我有個想法。我們可以在一個代碼編輯器中編輯我們的和弦庫。它就像我們在寫程式時一樣，會做好所有需要的檢查。這就是這個編輯器的由來。
 

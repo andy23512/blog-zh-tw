@@ -2,7 +2,7 @@
 title: Tangent 的 CharaChorder 秘訣收集
 description: Tangent 在這篇筆記中收集了來自他自身、CharaChorder Discord 伺服器和其他相關網站的 CharaChorder 秘訣。
 date: 2025-11-30T10:14:48.226Z
-updated: 2026-11-29T08:08:54.898Z
+updated: 2026-12-24T09:40:14.866Z
 categories: [筆記, 資源]
 alias:
   - /2025/11/28/tangent-的-charachorder-秘訣收集/
@@ -29,7 +29,7 @@ hackMDUrl: https://hackmd.io/@andy23512/HkxmY9K-Zx
 
 你可以參考<a href="{% post_path tangent-對學習使用-charachorder-3d-輸入裝置英打（逐字輸入）的建議 %}#記憶鍵盤佈局（無需輸入裝置）">我關於學習英打逐字輸入的文章中的「記憶鍵盤佈局（無需輸入裝置）」章節</a>。
 
-### CC1/2 的使用姿勢
+### CharaChorder One/Two (CC1/2) 的使用姿勢
 
 關於在 CC1 和 CC2 上建議的使用姿勢，你可以參考[這支影片](https://www.youtube.com/watch?v=GXvsBoK55B8&feature=youtu.be)。
 
@@ -107,7 +107,7 @@ hackMDUrl: https://hackmd.io/@andy23512/HkxmY9K-Zx
 
 ### 交替使用空白鍵
 
-在 CC 3D 輸入裝置的預設佈局上，有兩個空白鍵。一些使用者會交替使用它們來提升打字速度。更多細節可以參考[這個舊 Wiki 頁面中的 "Tech: Using both space keys" 章節](https://charachorder.notion.site/Typing-Exercises-a5adbdac10024675820be9f6c74a4994#:~:text=Tech%3A%20Using%20both%20space%20keys)
+在 CharaChorder (CC) 3D 輸入裝置的預設佈局上，有兩個空白鍵。一些使用者會交替使用它們來提升打字速度。更多細節可以參考[這個舊 Wiki 頁面中的 "Tech: Using both space keys" 章節](https://charachorder.notion.site/Typing-Exercises-a5adbdac10024675820be9f6c74a4994#:~:text=Tech%3A%20Using%20both%20space%20keys)
 
 ### 避免重複字元問題 
 

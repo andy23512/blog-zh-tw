@@ -2,7 +2,7 @@
 title: Tangent 的最新和弦列表
 description: Tangent 在這篇文章分享了他最新的和弦列表。
 date: 2024-03-27T12:49:00.801Z
-updated: 2026-11-29T08:09:25.135Z
+updated: 2026-12-24T09:57:17.350Z
 categories: [文章, 和弦]
 alias:
   - /2024/03/25/tangent-的最新和弦列表/
@@ -69,7 +69,7 @@ hackMDUrl: https://hackmd.io/@andy23512/rJS6r9-J0
 |i+n|interface|[`interface`](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#interfaces) 是一個在 TypeScript 中常用的宣告。|
 |p+v|private|[`private`](https://www.typescriptlang.org/docs/handbook/2/classes.html#private) 是一個在 TypeScript 中常用的關鍵字。|
 |r+t|return|`return` 是一個在  [`JavaScript/TypeScript`](https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Reference/Statements/return) 和 [`Python`](https://docs.python.org/zh-tw/3/tutorial/controlflow.html#defining-functions) 都常用的關鍵字。|
-|p+e|px|[`px`](https://developer.mozilla.org/zh-TW/docs/Glossary/CSS_pixel) 是 CSS 中常用的單位，並且它在 CC1 預設的英文佈局下較難打出。（`p` 是右手拇指第一搖桿的北鍵，`x` 是右手拇指第二搖桿的北鍵）|
+|p+e|px|[`px`](https://developer.mozilla.org/zh-TW/docs/Glossary/CSS_pixel) 是 CSS 中常用的單位，並且它在 CharaChorder 預設的英文佈局下較難打出。（`p` 是右手拇指第一搖桿的北鍵，`x` 是右手拇指第二搖桿的北鍵）|
 |u+p|update|"update" 是我寫 git commit 訊息時常用到的字。|
 |ㄎ+ㄧ|可以:no_entry_sign:|一個中文常用詞。|
 |ㄑ+ㄜ|企鵝:no_entry_sign:|我創造的第一個中文和弦。|

@@ -2,7 +2,7 @@
 title: Tangent 為 CharaChorder One、CharaChorder Two 和 Master Forge 取名字
 description: 在這篇文章，Tangent 講解了他為 CharaChorder One、CharaChorder Two 和 Master Forge 取的中文和英文名字。
 date: 2024-07-26T06:13:03.199Z
-updated: 2026-11-29T08:09:28.858Z
+updated: 2026-12-24T09:51:31.344Z
 categories: [文章, 作品]
 alias:
   - /2024/07/24/tangent-為-charachorder-one、charachorder-two-和-master-forge-取名字/
@@ -25,7 +25,7 @@ hackMDUrl: https://hackmd.io/@andy23512/rJD_0hxt0
 
 所以這在這篇文章，我會解釋我為它們取的英文和中文名字。
 
-## CharaChorder One 和 CharaChorder Two
+## CharaChorder One (CC1) 和 CharaChorder Two (CC2)
 
 我把 "CharaChorder" 翻譯成「流弦」。
 
@@ -55,7 +55,7 @@ hackMDUrl: https://hackmd.io/@andy23512/rJD_0hxt0
 
 ![下載](/blog-zh-tw/images/rk5f2LXX1e.png)[^行書]
 
-## Master Forge
+## Master Forge (M4G)
 
 我把 "Master Forge" 翻譯成「匠鍛」，基本上是直接翻譯，但我覺得這個名稱已經足夠。
 
@@ -93,11 +93,11 @@ hackMDUrl: https://hackmd.io/@andy23512/rJD_0hxt0
 
 ## Bonus 3: CharaChorder Lite、CharaChorder X 和 CCU 的中文名稱
 
-### CharaChorder Lite
+### CharaChorder Lite (CCL)
 
-我會把 "CharaChorder Lite" 翻譯成「流弦・簡」。因為相較於其他 CC 3D 輸入裝置來說，CC Lite 的學習曲線相對比較緩和。
+我會把 "CharaChorder Lite" 翻譯成「流弦・簡」。因為相較於其他 CharaChorder 3D 輸入裝置來說，CCL 的學習曲線相對比較緩和。
 
-### CharaChorder X
+### CharaChorder X (CCX)
 
 "CharaChorder X" 被我翻譯成「流弦・容」。因為 CCX 可以與不同的鍵盤相容。
 

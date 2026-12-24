@@ -2,7 +2,7 @@
 title: Tangent 對 CharaChorder One、CharaChorder Two 和 Master Forge 的相容語言的說明
 description: Tangent 說明了為什麼 CharaChorder One、CharaChorder Two 和 Master Forge 能夠如普通鍵盤一樣支援所有語言。這篇文章也會解釋到為何一個鍵盤可以藉由作業系統上的鍵盤佈局或語言設定來支援多種語言，以及如何在使用「QWERTY - US」以外的佈局下設定 CC1、CC2 和 M4G。
 date: 2024-10-09T16:55:29.566Z
-updated: 2026-11-29T08:10:01.345Z
+updated: 2026-12-24T09:45:26.577Z
 categories: [文章, 語言]
 alias:
   - /2024/10/08/tangent-對-charachorder-one、charachorder-two-和-master-forge-的相容語言的說明/
@@ -22,7 +22,7 @@ hackMDUrl: https://hackmd.io/@andy23512/SJ5KSVE1yx
 ## 簡短總結
 
 - 一、普通鍵盤會送出鍵擊的掃描碼，然後作業系統會根據鍵盤佈局設定把它們轉換成實際的字元。這就是普通鍵盤如何能支援作業系統支援的所有輸入語言。
-- 二、CC1、CC2 和 M4G 也可以支援這些語言，因為它們發送鍵擊的方式跟普通鍵盤一樣。
+- 二、CharaChorder One (CC1)、CharaChorder Two (CC2) 和 Master Forge (M4G) 也可以支援這些語言，因為它們發送鍵擊的方式跟普通鍵盤一樣。
 - 三、當你想要使 CC1、CC2 或 M4G 在一個「QWERTY - US」以外的作業系統佈局下輸出一個字元，你要對該鍵或者和弦輸出，設定在「QWERTY - US」佈局上對應（在相同位置）的字元。
 - 四、一些功能只支援 QWERTY 佈局或英文。
   - 預設的和弦庫
@@ -65,7 +65,7 @@ hackMDUrl: https://hackmd.io/@andy23512/SJ5KSVE1yx
 
 ## 二、在 CC1、CC2 和 M4G 上為何能輸入多種不同的語言？
 
-在 CC1、CC2 和 M4G (以及其他 CC 輸入裝置)，你能夠使用[裝置管理工具](https://charachorder.io/)來設定任何按鍵或者和弦，它們輸出的字元或者動作。但其實只會決定按鍵或和弦被使用時所送出的掃描碼（在「QWERTY - US」作業系統佈局上對應的掃描碼）。
+在 CC1、CC2 和 M4G (以及其他 CharaChorder (CC) 輸入裝置)，你能夠使用[裝置管理工具](https://charachorder.io/)來設定任何按鍵或者和弦，它們輸出的字元或者動作。但其實只會決定按鍵或和弦被使用時所送出的掃描碼（在「QWERTY - US」作業系統佈局上對應的掃描碼）。
 
 舉例來說，我們使用裝置管理工具，在 CC1、CC2 或 M4G 的一個搖桿上的四個方向，分別設定了字元 `1`、`q`、`a` 和 `z`。跟一般鍵盤的 QWERTY 範例類似，它們對應的掃描碼會是 `1E`、`14`、`04` 和 `1D`。在這之後的流程就會跟一般鍵盤一樣。底下的 GIF 會同步比較一般鍵盤和 CC1、CC2 或 M4G 的流程。
 

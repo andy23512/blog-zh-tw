@@ -2,7 +2,7 @@
 title: Tangent 的 CharaChorder 裝置喚醒問題相關資訊收集
 description: Tangent 在此筆記收集了有關 CharaChorder 裝置的喚醒問題的相關資訊。
 date: 2025-12-29T06:55:56.161Z
-updated: 2026-11-29T08:09:44.992Z
+updated: 2026-12-24T09:32:10.581Z
 categories: [筆記, 資源]
 alias:
   - /2025/12/27/tangent-的-charachorder-裝置喚醒問題相關資訊收集/
@@ -51,14 +51,14 @@ hackMDUrl: https://hackmd.io/@andy23512/rygE-8s1Nbg
 
 ### Windows
 
-- Windows PC (Windows 10 22H2) 與我的 CC2（CCOS 3.0.0-gamma.4）
+- Windows PC (Windows 10 22H2) 與我的 CharaChorder Two (CC2)（CCOS 3.0.0-gamma.4）
   - 在 CC2 上的任何鍵擊無法喚醒睡眠中的電腦。
   - 在電腦被喚醒之後，CC2 沒有一起被喚醒，拔出來重新連接之後才能使用。
 
 ### Mac
 
 - 在我的 Mac Mini 與最新的 macOS 26 Tahoe 作業系統上，當電腦在睡眠中時，在我 CC2 上的一個鍵擊可以成功喚醒電腦。
-- 之前，在我的 Mac Pro 與前代的 macOS（<= 25），電腦無法被我的 CC1 或 CC2 的任何鍵擊喚醒。
+- 之前，在我的 Mac Pro 與前代的 macOS（<= 25），電腦無法被我的 CharaChorder One (CC1) 或 CC2 的任何鍵擊喚醒。
 - 我的 MacBook Pro 與 macOS 26 Tahoe，無法被 CC2 配穩定版 CCOS（CCOS 2.1.0）喚醒，但可以被 CC2 配 CCOS gamma 版本喚醒（CCOS 3.0.0-gamma.4）。
 - 現在仍然沒有足夠的樣本證明這個問題可以只透過更新 macOS 或 CCOS 來修正這個問題。
 
